@@ -1,0 +1,7 @@
+test_get_stuInfo_success:
+  - studentId: 20154084
+    expected_status_code: 200
+  - studentId: 21000001
+    expected_status_code: 200
+  - studentId: 21000002
+    expected_status_code: 200

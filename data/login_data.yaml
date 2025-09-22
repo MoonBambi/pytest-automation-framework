@@ -1,0 +1,12 @@
+stu_login_data:
+   - studentId: 21000001
+     pwd: 123456
+     expected_status_code: 200
+tea_login_data:
+   - teacherId: 20081001
+     pwd: 123456
+     expected_status_code: 200
+adm_login_data:
+   - adminId: 6666
+     pwd: 123456
+     expected_status_code: 200
