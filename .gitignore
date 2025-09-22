@@ -1,0 +1,11 @@
+# Python 缓存文件
+__pycache__/
+
+# Pytest 缓存文件
+.pytest_cache/
+
+# Python 虚拟环境
+venv/
+
+# VS Code 相关
+.vscode/
